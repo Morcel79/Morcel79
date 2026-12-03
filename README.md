@@ -11,3 +11,9 @@ I’m a high school student learning Python and building small electronics proje
 ## Beyond the workbench
 
 For DECA, I’ve used sales and customer data from the laundromat to think through business decisions. In AP Statistics, I’m learning how the way I collect data affects the conclusions I can draw from it.
+
+## Arduino prototypes
+
+- [Walk-away sensor door](projects/sensor_door/) — A starter build with an ultrasonic sensor and a servo.
+- [Three-card tap counter](projects/card_scanner/) — Remember approved cards and their scan counts after power-off.
+- [Wash-and-fold drop-off bin](projects/dropoff_bin/) — Scan a card, print a bag label, and record the drop-off. Includes a computer-only demo.
