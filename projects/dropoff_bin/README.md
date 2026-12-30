@@ -36,6 +36,22 @@ python station.py COM3
 
 Replace COM3 with the port shown for your Uno. Use one station process per bin. Tap and remove the card, print, attach the label, then type **OPEN**. After dropping the bag, clear the lid and type **DONE** to close it and mark the order received. The program relies on that confirmation; the model has no bag sensor. If interrupted, check the bin and existing label before resuming with the same card.
 
+## Track turnaround times
+
+Typing **DONE** records when the bag was received. Leave the station running and use a second terminal in the same folder for the other steps, with the number from the sticker:
+
+```sh
+python station.py --ready 12
+python station.py --picked-up 12
+python station.py --report
+```
+
+Add `--demo` to each command to use the demo orders instead. Mark a bag ready as soon as it is folded, because the report measures from received to ready.
+
+The report gives the time that covered half of the bags, the time that covered 9 out of 10, and the slowest bag. It does not give an average, which can hide slow bags. The 9-out-of-10 time appears once 20 bags are finished, and it is still a rough estimate at that size. Bags that are not ready yet are listed separately. If many are waiting, the times look better than they really are.
+
+Orders from before this feature are kept, but the report skips them because their received time is unknown. If you mark the wrong bag, clear its **ready_at** or **picked_up_at** value to NULL in a SQLite viewer.
+
 ## Find an order
 
-The terminal prints the storage folder at startup. Open its **orders.sqlite** in a SQLite viewer and look up the printed number in the **orders** table. The **card** column identifies the card and **received** is 1 after confirmation. A repeat customer gets a new number for their next bag. Demo records are stored separately. Keep this local folder off GitHub.
+The terminal prints the storage folder at startup. Open its **orders.sqlite** in a SQLite viewer and look up the printed number in the **orders** table. The **card** column identifies the card and **received** is 1 after confirmation. **received_at**, **ready_at** and **picked_up_at** hold the times in UTC. A repeat customer gets a new number for their next bag. Demo records are stored separately. Keep this local folder off GitHub.
