@@ -4,8 +4,11 @@ Too few quarters and the change machine runs out. Too many and cash sits idle.
 This reads the quarters used on past weekends, resamples them thousands of times,
 and shows the chance of running out at each stocking level.
 
-**Status: not yet tested on real weekends.** `sample.csv` is made up, so its
-numbers say nothing about any real laundromat.
+- Summary: Estimates the chance the change machine runs out of quarters on a weekend, from past weekends.
+- Needs: Python only
+- Status: Tested on made-up weekends only, not yet on real ones.
+
+`sample.csv` is made up, so its numbers say nothing about any real laundromat.
 
 ## Try it
 
