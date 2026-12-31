@@ -1,5 +1,9 @@
 """Washer mix planner for one splittable load.
 
+Summary: Finds the cheapest set of washers for one big load of laundry.
+Needs: Python only
+Status: The built-in example gives the expected answer. Uses example prices, not checked against posted ones.
+
 Run with Python 3 from this directory:
     python washer_mix.py 55
     python washer_mix.py 55 --available 2 0 1 0 0

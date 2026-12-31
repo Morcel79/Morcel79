@@ -1,10 +1,13 @@
 # Which coin was that?
 
+- Summary: Guesses whether a dropped coin was a penny, nickel, dime or quarter from its ring.
+- Needs: Python only, plus a microphone and coins
+- Status: Tested on simulated sound only. Not yet tried on real coins, so there is no accuracy result.
+
 Drop a coin on a hard table, record the ring, and let Python guess whether it
 was a penny, nickel, dime or quarter.
 
-**Status: not yet tested on real coins.** It has only run on simulated sound, so
-there is no accuracy result yet. The simulated score is not a finding.
+The simulated score is not a finding.
 
 ## Try it without coins
 

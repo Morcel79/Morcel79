@@ -1,4 +1,9 @@
-"""Estimate rebound height from two consecutive bounce times in a recording."""
+"""Estimate rebound height from two consecutive bounce times in a recording.
+
+Summary: Estimates how high a ball bounced from the time between two impacts.
+Needs: Python only, plus a sound recording of the bounces
+Status: Checked on a made-up recording. No comparison with a ruler recorded yet.
+"""
 import math
 
 
