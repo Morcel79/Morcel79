@@ -1,3 +1,6 @@
+// Summary: Turns on a light when a detergent shelf is running low.
+// Needs: Arduino Uno, HC-SR04 distance sensor
+// Status: No test on a real Arduino recorded yet.
 // Uno R3: HC-SR04 VCC to 5V, GND to GND, TRIG to D9, ECHO to D10.
 // Set the cutoff halfway between readings with two and three boxes.
 // The sensor sits behind the slider: fewer boxes means a longer distance.

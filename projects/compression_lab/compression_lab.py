@@ -1,5 +1,9 @@
 """Run-length compression lab for students. Requires Python 3 and no packages.
 
+Summary: Shows how the order of data changes how small it can be compressed.
+Needs: Python only
+Status: Tested. Every run unpacks its results and checks them against the original.
+
 From this folder, run: python3 compression_lab.py
 Each row uses 256 A bytes and 256 B bytes. Predict which order packs smallest.
 Try another run length: python3 compression_lab.py --block 16

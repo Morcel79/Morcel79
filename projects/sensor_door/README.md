@@ -1,5 +1,9 @@
 # Walk-away sensor door
 
+- Summary: Opens a small cardboard door when a hand comes near and closes it after the hand leaves.
+- Needs: Arduino Uno, HC-SR04 distance sensor, small servo, 5V servo supply
+- Status: No test on a real Arduino recorded yet.
+
 Make a lightweight cardboard flap for this tabletop demo. Start with the servo horn detached and check the direction before attaching the flap.
 
 | Part | Uno connection |
