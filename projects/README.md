@@ -2,7 +2,7 @@
 
 <!-- Made by build_list.py. Edit the three lines in each project, not this page. -->
 
-14 small projects in Python and Arduino. The last column says what has really been
+15 small projects in Python and Arduino. The last column says what has really been
 tested, and what has not.
 
 | Project | What it does | What you need | Tested for real? |
@@ -16,6 +16,7 @@ tested, and what has not.
 | [Dropoff bin](dropoff_bin/) | Matches a laundry bag to a customer's card, prints a numbered label and tracks turnaround time. | Python for the demo. The full model adds an Arduino Uno, RC522 card reader, level shifter, servo and label printer | Order tracking tested in demo mode with made-up orders. No test on a real Arduino recorded yet. |
 | [Dryer queue](dryer_queue/) | Estimates when the next laundromat customer can start a dryer. | Python only | The built-in example gives the expected answer. No comparison with real waits recorded yet. |
 | [Paper light meter](paper_light_meter/) | Compares how much light gets through different papers. | Arduino Uno, photoresistor, 10k ohm resistor, flashlight | No test on a real Arduino recorded yet. |
+| [Promo test](promo_test/) | Plans a fair test of a store promotion, then checks whether the result could be luck. | Python only | Tested on simulated and made-up days only. Not yet used on a real promotion. |
 | [Ramp friction](ramp_friction/) | Measures how well an eraser grips a surface by tilting a ramp until it slides. | Python only, plus cardboard, an eraser and a ruler | The built-in example gives the expected answer. No real ramp measurements recorded yet. |
 | [Sensor door](sensor_door/) | Opens a small cardboard door when a hand comes near and closes it after the hand leaves. | Arduino Uno, HC-SR04 distance sensor, small servo, 5V servo supply | No test on a real Arduino recorded yet. |
 | [Tap tempo](tap_tempo/) | Shows the tempo, in beats per minute, as you tap a button. | Arduino Uno, push button | No test on a real Arduino recorded yet. |
