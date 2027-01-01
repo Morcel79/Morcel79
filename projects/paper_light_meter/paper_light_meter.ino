@@ -1,5 +1,9 @@
 /*
   Paper light meter for Arduino Uno R3
+
+  Summary: Compares how much light gets through different papers.
+  Needs: Arduino Uno, photoresistor, 10k ohm resistor, flashlight
+  Status: No test on a real Arduino recorded yet.
   Compare how much light reaches a photoresistor through different papers.
 
   Connect 5V -> photoresistor -> A0 -> 10k ohm resistor -> GND.

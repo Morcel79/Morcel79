@@ -1,5 +1,9 @@
 """Measure static friction with a cardboard ramp, a small eraser, and a ruler.
 
+Summary: Measures how well an eraser grips a surface by tilting a ramp until it slides.
+Needs: Python only, plus cardboard, an eraser and a ruler
+Status: The built-in example gives the expected answer. No real ramp measurements recorded yet.
+
 With Python 3 installed, run this file from a terminal. Each pair of numbers
 is the vertical rise and horizontal run in cm when the eraser first slides.
 

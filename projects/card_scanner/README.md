@@ -1,5 +1,9 @@
 # Three-card tap counter
 
+- Summary: Recognizes up to three RFID cards and counts each one's taps.
+- Needs: Arduino Uno, RC522 card reader, level shifter, two LEDs, two 330 ohm resistors
+- Status: An early build told real cards apart, but its lights did not respond. No later test recorded yet.
+
 | RC522 pin | Uno R3 connection |
 |---|---|
 | 3.3V / GND | 3.3V / GND |

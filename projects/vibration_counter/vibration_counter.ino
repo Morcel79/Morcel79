@@ -1,6 +1,10 @@
 /*
   Tabletop vibration event counter — Arduino Uno R3 + SW-420 module.
 
+  Summary: Counts taps and shakes on a table in 10-second windows.
+  Needs: Arduino Uno, SW-420 vibration sensor
+  Status: No test on a real Arduino recorded yet. Not for use on running machines.
+
   Wiring: SW-420 VCC -> 5V, GND -> GND, DO -> D2.
   Open Serial Monitor at 9600 baud. Adjust the module's small potentiometer
   until gentle taps are detected without constant triggering. Keep the sensor

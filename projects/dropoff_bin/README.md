@@ -1,5 +1,9 @@
 # Scan-to-label wash-and-fold bin
 
+- Summary: Matches a laundry bag to a customer's card, prints a numbered label and tracks turnaround time.
+- Needs: Python for the demo. The full model adds an Arduino Uno, RC522 card reader, level shifter, servo and label printer
+- Status: Order tracking tested in demo mode with made-up orders. No test on a real Arduino recorded yet.
+
 This tabletop prototype takes one bag per order. Each tap can start an order or resume an unfinished one for that card. The station accepts any compatible demo card. It stores the card-to-order match locally on the computer; only the order number appears on the sticker. The customer attaches the sticker before the model lid opens.
 
 ## Try the label without wiring anything

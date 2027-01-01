@@ -1,5 +1,9 @@
 """Estimate when the next customer can start drying a load.
 
+Summary: Estimates when the next laundromat customer can start a dryer.
+Needs: Python only
+Status: The built-in example gives the expected answer. No comparison with real waits recorded yet.
+
 Requires Python 3 only. From this folder, try:
     python dryer_queue.py --dryers 0 12 --queue 20 15 10
 Expected start times for the waiting loads: 0, 12, 20 minutes.

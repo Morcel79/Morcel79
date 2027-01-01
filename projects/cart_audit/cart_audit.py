@@ -1,5 +1,9 @@
 """Laundry cart availability audit for attendants. Python 3, standard library only.
 
+Summary: Shows how often a laundromat runs out of free carts during a shift.
+Needs: Python only
+Status: The built-in example gives the expected answer. No count from a real shift recorded yet.
+
 Count free carts every five minutes during one shift. Enter one count per
 observation in order, including actual zeros. Use a separate run for each
 uninterrupted observation period. Each count describes a snapshot in time.

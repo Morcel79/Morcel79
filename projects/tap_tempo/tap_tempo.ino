@@ -2,6 +2,10 @@
   Tap tempo meter for an Uno R3. A musician or dancer can tap a beat to
   estimate its tempo using the average of the last four tap intervals.
 
+  Summary: Shows the tempo, in beats per minute, as you tap a button.
+  Needs: Arduino Uno, push button
+  Status: No test on a real Arduino recorded yet.
+
   Setup: connect a momentary button between D2 and GND (use opposite
   switch contacts). The internal pull-up supplies the idle HIGH level.
   Open this sketch in Arduino IDE, select Arduino Uno, upload over USB,
