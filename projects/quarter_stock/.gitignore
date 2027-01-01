@@ -1,0 +1,4 @@
+# Real counts stay on your computer. Only the made-up sample is shared.
+*.csv
+!sample.csv
+__pycache__/
